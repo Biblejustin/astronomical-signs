@@ -881,20 +881,20 @@ year,kind,global_type,global_events,jerusalem_visible_events,visibility_denomina
 2025,lunar,N,0,0,all global events of this source type/year; fixed Jerusalem point,past modeled year
 2025,lunar,P,0,0,all global events of this source type/year; fixed Jerusalem point,past modeled year
 2025,lunar,T,2,1,all global events of this source type/year; fixed Jerusalem point,past modeled year
-2026,solar,P,0,0,all global events of this source type/year; fixed Jerusalem point,current model year; includes future scheduled dates
-2026,solar,A,1,0,all global events of this source type/year; fixed Jerusalem point,current model year; includes future scheduled dates
-2026,solar,T,1,0,all global events of this source type/year; fixed Jerusalem point,current model year; includes future scheduled dates
-2026,solar,H,0,0,all global events of this source type/year; fixed Jerusalem point,current model year; includes future scheduled dates
-2026,lunar,N,0,0,all global events of this source type/year; fixed Jerusalem point,current model year; includes future scheduled dates
-2026,lunar,P,1,1,all global events of this source type/year; fixed Jerusalem point,current model year; includes future scheduled dates
-2026,lunar,T,1,0,all global events of this source type/year; fixed Jerusalem point,current model year; includes future scheduled dates
-2027,solar,P,0,0,all global events of this source type/year; fixed Jerusalem point,future model year
-2027,solar,A,1,0,all global events of this source type/year; fixed Jerusalem point,future model year
-2027,solar,T,1,1,all global events of this source type/year; fixed Jerusalem point,future model year
-2027,solar,H,0,0,all global events of this source type/year; fixed Jerusalem point,future model year
-2027,lunar,N,3,1,all global events of this source type/year; fixed Jerusalem point,future model year
-2027,lunar,P,0,0,all global events of this source type/year; fixed Jerusalem point,future model year
-2027,lunar,T,0,0,all global events of this source type/year; fixed Jerusalem point,future model year
+2026,solar,P,0,0,all global events of this source type/year; fixed Jerusalem point,past modeled year
+2026,solar,A,1,0,all global events of this source type/year; fixed Jerusalem point,past modeled year
+2026,solar,T,1,0,all global events of this source type/year; fixed Jerusalem point,past modeled year
+2026,solar,H,0,0,all global events of this source type/year; fixed Jerusalem point,past modeled year
+2026,lunar,N,0,0,all global events of this source type/year; fixed Jerusalem point,past modeled year
+2026,lunar,P,1,1,all global events of this source type/year; fixed Jerusalem point,past modeled year
+2026,lunar,T,1,0,all global events of this source type/year; fixed Jerusalem point,past modeled year
+2027,solar,P,0,0,all global events of this source type/year; fixed Jerusalem point,current model year; includes future scheduled dates
+2027,solar,A,1,0,all global events of this source type/year; fixed Jerusalem point,current model year; includes future scheduled dates
+2027,solar,T,1,1,all global events of this source type/year; fixed Jerusalem point,current model year; includes future scheduled dates
+2027,solar,H,0,0,all global events of this source type/year; fixed Jerusalem point,current model year; includes future scheduled dates
+2027,lunar,N,3,1,all global events of this source type/year; fixed Jerusalem point,current model year; includes future scheduled dates
+2027,lunar,P,0,0,all global events of this source type/year; fixed Jerusalem point,current model year; includes future scheduled dates
+2027,lunar,T,0,0,all global events of this source type/year; fixed Jerusalem point,current model year; includes future scheduled dates
 2028,solar,P,0,0,all global events of this source type/year; fixed Jerusalem point,future model year
 2028,solar,A,1,0,all global events of this source type/year; fixed Jerusalem point,future model year
 2028,solar,T,1,0,all global events of this source type/year; fixed Jerusalem point,future model year

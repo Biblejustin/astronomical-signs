@@ -2,7 +2,7 @@
   "artifacts": {
     "annual_counts.csv": {
       "bytes": 142436,
-      "sha256": "bc8c0bc17c99b3eb3aabb3b4483666da13376540ff0ab3fd8509a46aaee32917"
+      "sha256": "133920e02b558ab0ded1774538e80756ff1d6b27e8f9ea30d450e87cc0731f30"
     },
     "global_catalog.csv": {
       "bytes": 385370,
@@ -18,14 +18,14 @@
     },
     "report.md": {
       "bytes": 4752,
-      "sha256": "a3625c25943c5fe9cd328be3e552eaee3fb45e3b8002b1f9064543dbeeb1414a"
+      "sha256": "a06ce5066badb634fa8de4976ce9bb15c663b7b035bbde9a008092c42f06c9d2"
     },
     "validation.json": {
       "bytes": 918664,
       "sha256": "fd811b014dff5d9d21216349c13de4023f4f149896edde2d127ae83443bf6e14"
     }
   },
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "calculation": {
     "algorithm": "Unmodified NASA JSEX and JLEX program.js plus official century element arrays, separately versioned and hash-pinned",
     "environment": "Source idealized horizon/refraction conventions only. No terrain, buildings, clouds, atmospheric extinction, twilight contrast or all-Israel spatial footprint. Lunar source altitude input does not enter its simplified altitude calculation; no elevation precision claim.",
